@@ -62,5 +62,13 @@ Covered: [VoxDev](https://voxdev.org/topic/methods-measurement/challenge-measuri
 
 "Property Tax Compliance under Low Fiscal Capacity: An Experiment with the Liberia Revenue Authority" (with [Oyebola Okunogbe](https://sites.google.com/site/oyebolaokunogbe/)). <br/>
 
+"Household Response to Time-of-Use Electricity Price Incentives and Smart-Meter Information: A Randomized Evaluation in Bishkek, Kyrgyz Republic" (with Sungsam Chung and Minyeong Seo). <br/>
+
+"Impact Evaluation of a Maternal and Newborn Health Program in Papua, Indonesia" (KOICA-funded). <br/>
+
+"Role of (Mis)Information in Sectarian Conflict: A Social Media Experiment in Pakistan" (with Saqib Hussain and Rida Ali Khan). <br/>
+
+"Encouraging Take-up of Climate Adaptation Loans and Crop Insurance: A Randomized Evaluation with Smallholder Farmers in Tanzania" (with Michell Dong). <br/>
+
 
 
