@@ -56,19 +56,18 @@ Covered: [VoxDev](https://voxdev.org/topic/methods-measurement/challenge-measuri
 
 <h2> Works in progress </h2>
 
-"**Raising Retail Productivity through Data Pooling**" (with [Emma Riley](https://emmaalriley.wordpress.com/), [Brenda Samaniego de la Parra](https://sites.google.com/nd.edu/samaniego-de-la-parra/), and [Ajay Shenoy](https://people.ucsc.edu/~azshenoy/)). <br/>
+"**Raising Retail Productivity through Data Pooling in Zambia**" (with [Emma Riley](https://emmaalriley.wordpress.com/), [Brenda Samaniego de la Parra](https://sites.google.com/nd.edu/samaniego-de-la-parra/), and [Ajay Shenoy](https://people.ucsc.edu/~azshenoy/)). <br/>
+
+"**Do Small Firms Act on Public Demand Information? Experimental Evidence from Tourism Enterprises in Zanzibar**" (with Minjin Kang). <br/>
+
+"**Role of (Mis)Information in Sectarian Conflict: A Social Media Experiment in Pakistan**" (with Saqib Hussain and Rida Ali Khan). <br/>
+
+"**Household Response to Time-of-Use Electricity Price Incentives and Smart-Meter Information: A Randomized Evaluation in Bishkek, Kyrgyz Republic**" (with Sungsam Chung and Minyeong Seo). <br/>
+
+"**Encouraging Take-up of Climate Adaptation Loans and Crop Insurance: A Randomized Evaluation with Smallholder Farmers in Tanzania**" (with Michell Dong). <br/>
+
+"**Impact Evaluation of a Maternal and Newborn Health Program in Papua, Indonesia**" (with Chungeun Yoon). <br/>
 
 "**Understanding Gendered Differences in Job Search Behavior: Evidence from Urban India**" (with [Rolly Kapoor](https://rollykapoor.github.io/) and Monica Shandal). <br/>
 
 <!-- "**Property Tax Compliance under Low Fiscal Capacity: An Experiment with the Liberia Revenue Authority**" (with [Oyebola Okunogbe](https://sites.google.com/site/oyebolaokunogbe/)). <br/> -->
-
-"**Household Response to Time-of-Use Electricity Price Incentives and Smart-Meter Information: A Randomized Evaluation in Bishkek, Kyrgyz Republic**" (with Sungsam Chung and Minyeong Seo). <br/>
-
-"**Impact Evaluation of a Maternal and Newborn Health Program in Papua, Indonesia**" (with Chungeun Yoon). <br/>
-
-"**Role of (Mis)Information in Sectarian Conflict: A Social Media Experiment in Pakistan**" (with Saqib Hussain and Rida Ali Khan). <br/>
-
-"**Encouraging Take-up of Climate Adaptation Loans and Crop Insurance: A Randomized Evaluation with Smallholder Farmers in Tanzania**" (with Michell Dong). <br/>
-
-
-
