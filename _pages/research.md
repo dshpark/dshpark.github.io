@@ -60,11 +60,11 @@ Covered: [VoxDev](https://voxdev.org/topic/methods-measurement/challenge-measuri
 
 "**Understanding Gendered Differences in Job Search Behavior: Evidence from Urban India**" (with [Rolly Kapoor](https://rollykapoor.github.io/) and Monica Shandal). <br/>
 
-"**Property Tax Compliance under Low Fiscal Capacity: An Experiment with the Liberia Revenue Authority**" (with [Oyebola Okunogbe](https://sites.google.com/site/oyebolaokunogbe/)). <br/>
+<!-- "**Property Tax Compliance under Low Fiscal Capacity: An Experiment with the Liberia Revenue Authority**" (with [Oyebola Okunogbe](https://sites.google.com/site/oyebolaokunogbe/)). <br/> -->
 
 "**Household Response to Time-of-Use Electricity Price Incentives and Smart-Meter Information: A Randomized Evaluation in Bishkek, Kyrgyz Republic**" (with Sungsam Chung and Minyeong Seo). <br/>
 
-"**Impact Evaluation of a Maternal and Newborn Health Program in Papua, Indonesia**" (KOICA-funded). <br/>
+"**Impact Evaluation of a Maternal and Newborn Health Program in Papua, Indonesia**" (with Chungeun Yoon). <br/>
 
 "**Role of (Mis)Information in Sectarian Conflict: A Social Media Experiment in Pakistan**" (with Saqib Hussain and Rida Ali Khan). <br/>
 
